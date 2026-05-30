@@ -1,0 +1,1235 @@
+Model,Feature,Coefficient
+OLS Full,Intercept,13.722211996193337
+OLS Full,Rooms,0.20489104162481916
+OLS Full,Distance,-0.24330407226552106
+OLS Full,Bedroom2,-0.05615738833469134
+OLS Full,Bathroom,0.05940101906287838
+OLS Full,Car,0.02931542632045311
+OLS Full,Landsize,-0.00343877648279351
+OLS Full,BuildingArea,0.002026471178634711
+OLS Full,YearBuilt,-0.02927407824379722
+OLS Full,Propertycount,0.7321731310939589
+OLS Full,LogLandsize,0.05713483836569642
+OLS Full,LogBuildingArea,0.027254329058188854
+OLS Full,RoomsPerBathroom,0.010446453307646465
+OLS Full,Suburb_Aberfeldie,8942781070.939455
+OLS Full,Suburb_Airport West,13108207976.61487
+OLS Full,Suburb_Albanvale,-2911847162.421512
+OLS Full,Suburb_Albert Park,-1107355301.8035345
+OLS Full,Suburb_Albion,-8003843629.598102
+OLS Full,Suburb_Alphington,16830126804.478146
+OLS Full,Suburb_Altona,3189495178.5809746
+OLS Full,Suburb_Altona Meadows,1569390839.2246513
+OLS Full,Suburb_Altona North,3711872398.850288
+OLS Full,Suburb_Ardeer,-4536744685.769538
+OLS Full,Suburb_Armadale,-3443097949.852398
+OLS Full,Suburb_Ascot Vale,15136494802.93962
+OLS Full,Suburb_Ashburton,2386234087.0365705
+OLS Full,Suburb_Ashwood,7829788540.852092
+OLS Full,Suburb_Aspendale,5118715470.892901
+OLS Full,Suburb_Aspendale Gardens,3238474927.4380155
+OLS Full,Suburb_Attwood,3914275048.467693
+OLS Full,Suburb_Avondale Heights,12684150624.195011
+OLS Full,Suburb_Bacchus Marsh,509692710349.58636
+OLS Full,Suburb_Balaclava,-854755863.9229887
+OLS Full,Suburb_Balwyn,3431943062.660816
+OLS Full,Suburb_Balwyn North,3923003709.336282
+OLS Full,Suburb_Bayswater,2552802350.83434
+OLS Full,Suburb_Bayswater North,2189159292.7075253
+OLS Full,Suburb_Beaconsfield,-20855664902.267704
+OLS Full,Suburb_Beaconsfield Upper,-20855664902.265465
+OLS Full,Suburb_Beaumaris,-363656607.23436576
+OLS Full,Suburb_Bellfield,5821692781.807124
+OLS Full,Suburb_Bentleigh,-2992671907.212194
+OLS Full,Suburb_Bentleigh East,-4016007772.8982463
+OLS Full,Suburb_Berwick,-14642293777.010221
+OLS Full,Suburb_Black Rock,-191048159.4792901
+OLS Full,Suburb_Blackburn,-20540407111.7757
+OLS Full,Suburb_Blackburn North,-16079082402.327003
+OLS Full,Suburb_Blackburn South,-16605641963.652514
+OLS Full,Suburb_Bonbeach,3238474927.443086
+OLS Full,Suburb_Boronia,2821840245.022248
+OLS Full,Suburb_Box Hill,-24008698036.388016
+OLS Full,Suburb_Braybrook,2013454010.981978
+OLS Full,Suburb_Briar Hill,5082173425.732186
+OLS Full,Suburb_Brighton,-694747527.7803053
+OLS Full,Suburb_Brighton East,-636814331.8450383
+OLS Full,Suburb_Broadmeadows,8887049543.338335
+OLS Full,Suburb_Brookfield,18760288017.095707
+OLS Full,Suburb_Brooklyn,-6124365482.657434
+OLS Full,Suburb_Brunswick,33429650214.523483
+OLS Full,Suburb_Brunswick East,21057432296.849316
+OLS Full,Suburb_Brunswick West,24267533044.07299
+OLS Full,Suburb_Bulla,573126741.9422123
+OLS Full,Suburb_Bulleen,-2084411773.0391467
+OLS Full,Suburb_Bullengarook,4950570524.694503
+OLS Full,Suburb_Bundoora,13574057165.18946
+OLS Full,Suburb_Burnley,0.013582444361146025
+OLS Full,Suburb_Burnside,-4802306848.727613
+OLS Full,Suburb_Burnside Heights,-7202633875.453712
+OLS Full,Suburb_Burwood,9825758540.51465
+OLS Full,Suburb_Burwood East,-16862721735.825954
+OLS Full,Suburb_Cairnlea,-4261725245.0485444
+OLS Full,Suburb_Camberwell,3736317523.8239746
+OLS Full,Suburb_Campbellfield,4375991206.734939
+OLS Full,Suburb_Canterbury,2059961729.0774553
+OLS Full,Suburb_Carlton,7147227199.087822
+OLS Full,Suburb_Carlton North,7147227199.126544
+OLS Full,Suburb_Carnegie,-2713528932.74359
+OLS Full,Suburb_Caroline Springs,-10734341918.17295
+OLS Full,Suburb_Carrum,4691811156.856812
+OLS Full,Suburb_Carrum Downs,6287050928.507805
+OLS Full,Suburb_Caulfield,-753466940.4302446
+OLS Full,Suburb_Caulfield East,-779894476.4626865
+OLS Full,Suburb_Caulfield North,-1394060440.9215875
+OLS Full,Suburb_Caulfield South,-1596546030.0730991
+OLS Full,Suburb_Chadstone,6715769789.473462
+OLS Full,Suburb_Chelsea,5219966132.026852
+OLS Full,Suburb_Chelsea Heights,3831463440.6726704
+OLS Full,Suburb_Cheltenham,-479012970.1057975
+OLS Full,Suburb_Chirnside Park,893106618.4269326
+OLS Full,Suburb_Clarinda,3547408705.8638477
+OLS Full,Suburb_Clayton,583899626.3304498
+OLS Full,Suburb_Clayton South,5512518826.434198
+OLS Full,Suburb_Clifton Hill,0.01560655917081355
+OLS Full,Suburb_Clyde North,-4352505987.25214
+OLS Full,Suburb_Coburg,36222055057.49609
+OLS Full,Suburb_Coburg North,23197087466.53445
+OLS Full,Suburb_Collingwood,-0.0033461352464004635
+OLS Full,Suburb_Coolaroo,2989920007.847648
+OLS Full,Suburb_Craigieburn,14593343176.223442
+OLS Full,Suburb_Cranbourne,-11403257978.048746
+OLS Full,Suburb_Cranbourne East,-3801783759.735238
+OLS Full,Suburb_Cranbourne North,-6584580510.051795
+OLS Full,Suburb_Cranbourne West,-7603044224.194637
+OLS Full,Suburb_Cremorne,0.01769119320452809
+OLS Full,Suburb_Croydon,4829842051.242253
+OLS Full,Suburb_Croydon Hills,1761201544.6977937
+OLS Full,Suburb_Croydon North,2123845224.544362
+OLS Full,Suburb_Croydon South,1679278323.9737191
+OLS Full,Suburb_Dallas,5869390852.36599
+OLS Full,Suburb_Dandenong,7336338277.908209
+OLS Full,Suburb_Dandenong North,7336338277.92172
+OLS Full,Suburb_Darley,294284725610.8148
+OLS Full,Suburb_Deepdene,617313952.4585907
+OLS Full,Suburb_Deer Park,-6124365482.695552
+OLS Full,Suburb_Delahey,-4536744685.775494
+OLS Full,Suburb_Derrimut,-4117312249.53201
+OLS Full,Suburb_Diamond Creek,-6944597420.117508
+OLS Full,Suburb_Diggers Rest,1403707042.8701253
+OLS Full,Suburb_Dingley Village,6140906673.1610775
+OLS Full,Suburb_Docklands,1497898924.7052045
+OLS Full,Suburb_Doncaster,-2589232781.3088293
+OLS Full,Suburb_Doncaster East,-1973796978.7759764
+OLS Full,Suburb_Donvale,-1182468654.8810587
+OLS Full,Suburb_Doreen,-8428679357.665022
+OLS Full,Suburb_Doveton,-14719515591.413372
+OLS Full,Suburb_Eaglemont,6721231242.861846
+OLS Full,Suburb_East Melbourne,5188362433.3820305
+OLS Full,Suburb_Edithvale,5118715470.89977
+OLS Full,Suburb_Elsternwick,-1764479476.2148652
+OLS Full,Suburb_Eltham,9913004705.814829
+OLS Full,Suburb_Eltham North,5082173425.726776
+OLS Full,Suburb_Elwood,-1582703221.4739656
+OLS Full,Suburb_Emerald,-25542282641.78553
+OLS Full,Suburb_Endeavour Hills,-15201901365.68902
+OLS Full,Suburb_Epping,15646608269.00676
+OLS Full,Suburb_Essendon,19923477149.510986
+OLS Full,Suburb_Essendon North,6749399723.673547
+OLS Full,Suburb_Essendon West,6541976506.560289
+OLS Full,Suburb_Eumemmerring,-3801783759.7302914
+OLS Full,Suburb_Fairfield,17618673520.223534
+OLS Full,Suburb_Fawkner,12600461066.287119
+OLS Full,Suburb_Fawkner Lot,252046277.11107522
+OLS Full,Suburb_Ferntree Gully,3330616464.116053
+OLS Full,Suburb_Ferny Creek,315811590.1830932
+OLS Full,Suburb_Fitzroy,-0.008146149036350723
+OLS Full,Suburb_Fitzroy North,20387181230.643795
+OLS Full,Suburb_Flemington,8462823811.007126
+OLS Full,Suburb_Footscray,3254353670.3342896
+OLS Full,Suburb_Forest Hill,-19466472611.553215
+OLS Full,Suburb_Frankston,11831832611.794287
+OLS Full,Suburb_Frankston North,9714964626.523323
+OLS Full,Suburb_Frankston South,8194676139.119134
+OLS Full,Suburb_Gardenvale,-636854255.0348222
+OLS Full,Suburb_Gisborne,10785804493.27052
+OLS Full,Suburb_Gisborne South,3500742613.802597
+OLS Full,Suburb_Gladstone Park,3797940805.3173943
+OLS Full,Suburb_Glen Huntly,-1272831280.1189013
+OLS Full,Suburb_Glen Iris,4001335695.2279806
+OLS Full,Suburb_Glen Waverley,12639796992.278234
+OLS Full,Suburb_Glenroy,30880317528.49849
+OLS Full,Suburb_Gowanbrae,7559212532.341904
+OLS Full,Suburb_Greensborough,12228680986.394152
+OLS Full,Suburb_Greenvale,8958226528.64645
+OLS Full,Suburb_Hadfield,15201481684.205729
+OLS Full,Suburb_Hallam,-10057189809.889288
+OLS Full,Suburb_Hampton,-584240060.6249037
+OLS Full,Suburb_Hampton East,-358363958.72634083
+OLS Full,Suburb_Hampton Park,-8500266831.044895
+OLS Full,Suburb_Hawthorn,3985798305.3819866
+OLS Full,Suburb_Hawthorn East,3166642292.812738
+OLS Full,Suburb_Healesville,373669570.44559884
+OLS Full,Suburb_Heatherton,1448555891.6853197
+OLS Full,Suburb_Heathmont,3002467328.976865
+OLS Full,Suburb_Heidelberg,10073738853.160603
+OLS Full,Suburb_Heidelberg Heights,12490111523.740288
+OLS Full,Suburb_Heidelberg West,11831508502.758745
+OLS Full,Suburb_Highett,-363656607.2386677
+OLS Full,Suburb_Hillside,-8078812962.266717
+OLS Full,Suburb_Hoppers Crossing,6867975896.615712
+OLS Full,Suburb_Hughesdale,5575004975.353628
+OLS Full,Suburb_Huntingdale,2277816347.163651
+OLS Full,Suburb_Hurstbridge,-2254004153.2725935
+OLS Full,Suburb_Ivanhoe,14776081827.723547
+OLS Full,Suburb_Ivanhoe East,7828198806.120434
+OLS Full,Suburb_Jacana,7489759153.707524
+OLS Full,Suburb_Kalkallo,1130239116.8541522
+OLS Full,Suburb_Kealba,-6222218613.469129
+OLS Full,Suburb_Keilor,-3967632427.503344
+OLS Full,Suburb_Keilor Downs,-6506903498.756423
+OLS Full,Suburb_Keilor East,-14379150268.39238
+OLS Full,Suburb_Keilor Lodge,-2461072955.7218018
+OLS Full,Suburb_Keilor Park,-5923783859.962858
+OLS Full,Suburb_Kensington,11569507667.696304
+OLS Full,Suburb_Kew,4070484647.105925
+OLS Full,Suburb_Kew East,2207837779.168247
+OLS Full,Suburb_Keysborough,6126127723.344767
+OLS Full,Suburb_Kilsyth,2189159292.7051845
+OLS Full,Suburb_Kings Park,-3480083444.623892
+OLS Full,Suburb_Kingsbury,13614598860.872637
+OLS Full,Suburb_Kingsville,1780231850.463435
+OLS Full,Suburb_Knoxfield,1838776556.619753
+OLS Full,Suburb_Kooyong,-710595247.7078437
+OLS Full,Suburb_Kurunjang,-5731305360.886688
+OLS Full,Suburb_Lalor,11609887347.49525
+OLS Full,Suburb_Langwarrin,10081463843.063005
+OLS Full,Suburb_Laverton,839163561.5078276
+OLS Full,Suburb_Lilydale,631579710.5700874
+OLS Full,Suburb_Lower Plenty,5238464203.290299
+OLS Full,Suburb_Lynbrook,-5376410815.170987
+OLS Full,Suburb_Lysterfield,-580159959.669977
+OLS Full,Suburb_MacLeod,9392173620.863602
+OLS Full,Suburb_Maidstone,2730564965.693341
+OLS Full,Suburb_Malvern,-3170944172.4511037
+OLS Full,Suburb_Malvern East,-4281361209.1688333
+OLS Full,Suburb_Maribyrnong,3035339651.8622937
+OLS Full,Suburb_McKinnon,-944347337.8565962
+OLS Full,Suburb_Meadow Heights,6961345657.097511
+OLS Full,Suburb_Melbourne,10225697942.915836
+OLS Full,Suburb_Melton,54128945692.31005
+OLS Full,Suburb_Melton South,70131736107.27881
+OLS Full,Suburb_Melton West,-8102870920.672356
+OLS Full,Suburb_Mentone,8796655482.170086
+OLS Full,Suburb_Mernda,11523185810.192764
+OLS Full,Suburb_Mickleham,2989920007.8503995
+OLS Full,Suburb_Middle Park,-836410321.4375422
+OLS Full,Suburb_Mill Park,15259116562.440495
+OLS Full,Suburb_Mitcham,-25396968556.726738
+OLS Full,Suburb_Monbulk,315811590.18216056
+OLS Full,Suburb_Mont Albert,4499392162.905146
+OLS Full,Suburb_Montmorency,8796113962.685644
+OLS Full,Suburb_Moonee Ponds,16592946347.970835
+OLS Full,Suburb_Moorabbin,16668412899.916826
+OLS Full,Suburb_Mooroolbark,1699604718.563289
+OLS Full,Suburb_Mordialloc,6940014093.303392
+OLS Full,Suburb_Mount Evelyn,546976622.8065948
+OLS Full,Suburb_Mount Waverley,13629741196.47314
+OLS Full,Suburb_Mulgrave,838335515.1896485
+OLS Full,Suburb_Murrumbeena,-2107353633.8306127
+OLS Full,Suburb_Narre Warren,-14220729485.602728
+OLS Full,Suburb_New Gisborne,4287418201.087268
+OLS Full,Suburb_Newport,4423899711.960143
+OLS Full,Suburb_Niddrie,11731098066.871296
+OLS Full,Suburb_Noble Park,8175879335.835242
+OLS Full,Suburb_North Melbourne,9218963008.70294
+OLS Full,Suburb_North Warrandyte,-4178210079.657591
+OLS Full,Suburb_Northcote,38157476708.05241
+OLS Full,Suburb_Notting Hill,2277816347.1652117
+OLS Full,Suburb_Nunawading,-1298291611.5930903
+OLS Full,Suburb_Oak Park,17444705211.26241
+OLS Full,Suburb_Oakleigh,6878454950.649207
+OLS Full,Suburb_Oakleigh East,4127376599.6663437
+OLS Full,Suburb_Oakleigh South,9535234110.773762
+OLS Full,Suburb_Officer,-25542282641.784977
+OLS Full,Suburb_Ormond,-2029650458.634311
+OLS Full,Suburb_Pakenham,-46626124866.092804
+OLS Full,Suburb_Parkdale,8054108750.475976
+OLS Full,Suburb_Parkville,6137260804.904595
+OLS Full,Suburb_Pascoe Vale,29634494784.448616
+OLS Full,Suburb_Patterson Lakes,2290210332.184227
+OLS Full,Suburb_Plumpton,-5881330792.773028
+OLS Full,Suburb_Point Cook,5480010918.495837
+OLS Full,Suburb_Port Melbourne,8902891804.782913
+OLS Full,Suburb_Prahran,-3955393660.4045615
+OLS Full,Suburb_Preston,42251341111.36353
+OLS Full,Suburb_Princes Hill,0.0163805095271265
+OLS Full,Suburb_Research,-3737190448.849838
+OLS Full,Suburb_Reservoir,56077158860.592606
+OLS Full,Suburb_Richmond,-0.21957282140645368
+OLS Full,Suburb_Riddells Creek,2475455628.981219
+OLS Full,Suburb_Ringwood,3519734326.085511
+OLS Full,Suburb_Ringwood East,2758259115.213514
+OLS Full,Suburb_Ringwood North,-972800589.1476464
+OLS Full,Suburb_Ripponlea,-432247942.2203982
+OLS Full,Suburb_Rockbank,-4159015145.373718
+OLS Full,Suburb_Rosanna,12992568929.076914
+OLS Full,Suburb_Rowville,-2899202294.9548883
+OLS Full,Suburb_Roxburgh Park,9168404337.118929
+OLS Full,Suburb_Sandhurst,1406440469.9224336
+OLS Full,Suburb_Sandringham,-336351105.1443169
+OLS Full,Suburb_Scoresby,1474470311.8370738
+OLS Full,Suburb_Seabrook,593419089.1022396
+OLS Full,Suburb_Seaford,8194676139.105535
+OLS Full,Suburb_Seaholme,1412166192.9943113
+OLS Full,Suburb_Seddon,2193504811.3634057
+OLS Full,Suburb_Silvan,446614788.30507964
+OLS Full,Suburb_Skye,2435914584.3242807
+OLS Full,Suburb_South Kingsville,1677633806.3045845
+OLS Full,Suburb_South Melbourne,-1352147768.0803807
+OLS Full,Suburb_South Morang,11950327385.776926
+OLS Full,Suburb_South Yarra,10096109873.388086
+OLS Full,Suburb_Southbank,4143685956.6946626
+OLS Full,Suburb_Spotswood,2110297460.6656659
+OLS Full,Suburb_Springvale,6512967075.666607
+OLS Full,Suburb_Springvale South,3614237292.931161
+OLS Full,Suburb_St Albans,-9827337017.595879
+OLS Full,Suburb_St Helena,3812242512.875567
+OLS Full,Suburb_St Kilda,-1899004743.1213236
+OLS Full,Suburb_Strathmore,12575851807.448298
+OLS Full,Suburb_Strathmore Heights,3898736761.2238884
+OLS Full,Suburb_Sunbury,6049939029.996401
+OLS Full,Suburb_Sunshine,-12843413068.20222
+OLS Full,Suburb_Sunshine North,-10816996142.630249
+OLS Full,Suburb_Sunshine West,-12560761169.687597
+OLS Full,Suburb_Surrey Hills,3196155087.1612725
+OLS Full,Suburb_Sydenham,-5041846763.69774
+OLS Full,Suburb_Tarneit,3581915702.0592785
+OLS Full,Suburb_Taylors Hill,-12698711498.823202
+OLS Full,Suburb_Taylors Lakes,-7851736575.76366
+OLS Full,Suburb_Tecoma,315811590.18342346
+OLS Full,Suburb_Templestowe,-1489523675.197431
+OLS Full,Suburb_Templestowe Lower,-2402091106.836286
+OLS Full,Suburb_The Basin,851403037.3294897
+OLS Full,Suburb_Thomastown,11866144793.85112
+OLS Full,Suburb_Thornbury,34093460486.922676
+OLS Full,Suburb_Toorak,-3681331368.28535
+OLS Full,Suburb_Travancore,3717384960.1212864
+OLS Full,Suburb_Truganina,-10183958508.56384
+OLS Full,Suburb_Tullamarine,-7041616910.96398
+OLS Full,Suburb_Upwey,446614788.29761136
+OLS Full,Suburb_Vermont,2907260056.4638224
+OLS Full,Suburb_Vermont South,-15255008062.276651
+OLS Full,Suburb_Viewbank,9499141426.658646
+OLS Full,Suburb_Wallan,-4206711660.33197
+OLS Full,Suburb_Wantirna,2905959248.2799635
+OLS Full,Suburb_Wantirna South,2905959248.2725368
+OLS Full,Suburb_Warrandyte,-573924071.8762714
+OLS Full,Suburb_Warranwood,919926365.4936773
+OLS Full,Suburb_Waterways,1024307191.8047781
+OLS Full,Suburb_Watsonia,10556640258.356531
+OLS Full,Suburb_Watsonia North,5916394967.95182
+OLS Full,Suburb_Wattle Glen,-1593858185.107834
+OLS Full,Suburb_Werribee,7271052983.116565
+OLS Full,Suburb_Werribee South,941240339.8789705
+OLS Full,Suburb_West Footscray,2843258243.764161
+OLS Full,Suburb_West Melbourne,5761037440.711034
+OLS Full,Suburb_Westmeadows,6487961481.133074
+OLS Full,Suburb_Wheelers Hill,755874015.2114571
+OLS Full,Suburb_Whittlesea,3349202081.9686265
+OLS Full,Suburb_Williams Landing,1488129221.550106
+OLS Full,Suburb_Williamstown,4041062599.179021
+OLS Full,Suburb_Williamstown North,1492857000.9956272
+OLS Full,Suburb_Windsor,-989244479.532387
+OLS Full,Suburb_Wollert,8863444526.825554
+OLS Full,Suburb_Wonga Park,19886605.035250172
+OLS Full,Suburb_Wyndham Vale,4309345218.458678
+OLS Full,Suburb_Yallambie,7743710930.656979
+OLS Full,Suburb_Yarra Glen,373669570.4445479
+OLS Full,Suburb_Yarraville,3495020964.7415175
+OLS Full,Suburb_croydon,531144104.1804446
+OLS Full,Suburb_viewbank,1270980775.9777455
+OLS Full,Type_t,-0.05186308844457179
+OLS Full,Type_u,-0.1916601389661946
+OLS Full,Method_S,0.04008879112563876
+OLS Full,Method_SA,0.00404578988723767
+OLS Full,Method_SP,0.01565424130215097
+OLS Full,Method_VB,-0.0006386240037653612
+OLS Full,CouncilArea_Bayside City Council,31574637612.981453
+OLS Full,CouncilArea_Boroondara City Council,30322926752.09617
+OLS Full,CouncilArea_Brimbank City Council,59135565063.40738
+OLS Full,CouncilArea_Cardinia Shire Council,72575749263.15955
+OLS Full,CouncilArea_Casey City Council,42608367455.40206
+OLS Full,CouncilArea_Darebin City Council,-43458659964.44725
+OLS Full,CouncilArea_Frankston City Council,-16567800508.774645
+OLS Full,CouncilArea_Glen Eira City Council,40620742025.88478
+OLS Full,CouncilArea_Greater Dandenong City Council,-13763505292.482964
+OLS Full,CouncilArea_Hobsons Bay City Council,9775786956.350878
+OLS Full,CouncilArea_Hume City Council,4563717922.347165
+OLS Full,CouncilArea_Kingston City Council,-19489091309.494373
+OLS Full,CouncilArea_Knox City Council,11707244291.525
+OLS Full,CouncilArea_Macedon Ranges Shire Council,-5002882219.206248
+OLS Full,CouncilArea_Manningham City Council,37507233561.04649
+OLS Full,CouncilArea_Maribyrnong City Council,14492958199.69695
+OLS Full,CouncilArea_Maroondah City Council,12536426823.099964
+OLS Full,CouncilArea_Melbourne City Council,11607908055.94369
+OLS Full,CouncilArea_Melton City Council,43815580658.82093
+OLS Full,CouncilArea_Mitchell Shire Council,8578323457.934638
+OLS Full,CouncilArea_Monash City Council,2642814034.5956182
+OLS Full,CouncilArea_Moonee Valley City Council,-15197702608.809048
+OLS Full,CouncilArea_Moorabool Shire Council,-560595633869.889
+OLS Full,CouncilArea_Moreland City Council,-21437817182.21203
+OLS Full,CouncilArea_Nillumbik Shire Council,24084419833.944443
+OLS Full,CouncilArea_Port Phillip City Council,29254876121.54896
+OLS Full,CouncilArea_Stonnington City Council,33071526378.784477
+OLS Full,CouncilArea_Whitehorse City Council,78866348105.53482
+OLS Full,CouncilArea_Whittlesea City Council,-2997141152.72562
+OLS Full,CouncilArea_Wyndham City Council,1320633226.121498
+OLS Full,CouncilArea_Yarra City Council,34332717982.251583
+OLS Full,CouncilArea_Yarra Ranges Shire Council,8523390706.198721
+OLS Full,Regionname_Eastern Victoria,-2532072823.8278165
+OLS Full,Regionname_Northern Metropolitan,-1384133606.7926142
+OLS Full,Regionname_Northern Victoria,-3148461455.431815
+OLS Full,Regionname_South-Eastern Metropolitan,34065552319.6342
+OLS Full,Regionname_Southern Metropolitan,21637171179.40808
+OLS Full,Regionname_Western Metropolitan,32299322094.064014
+OLS Full,Regionname_Western Victoria,-109037534834.62958
+OLS Selected,Intercept,13.7222912686592
+OLS Selected,Rooms,0.2089191929401191
+OLS Selected,Type_u,-0.162558027168094
+OLS Selected,Bedroom2,-0.06423958390816675
+OLS Selected,Bathroom,0.0778299442070535
+OLS Selected,Regionname_Southern Metropolitan,0.026172731308714527
+OLS Selected,CouncilArea_Boroondara City Council,0.03845806827314003
+OLS Selected,LogBuildingArea,0.03393578070931267
+OLS Selected,YearBuilt,-0.05326833478942737
+OLS Selected,LogLandsize,0.05725597042122152
+OLS Selected,Distance,-0.1710317463824193
+OLS Selected,Regionname_Northern Metropolitan,-0.0654443562640275
+OLS Selected,CouncilArea_Bayside City Council,0.037775286995277095
+OLS Selected,CouncilArea_Hume City Council,-0.061000623371257376
+OLS Selected,Car,0.024587415829077384
+OLS Selected,Regionname_Western Metropolitan,-0.07828746307497919
+OLS Selected,CouncilArea_Brimbank City Council,-0.05531331145738076
+OLS Selected,Suburb_Brighton,0.02745083202832555
+OLS Selected,CouncilArea_Wyndham City Council,-0.04652411059024663
+OLS Selected,CouncilArea_Whittlesea City Council,-0.038527372517326026
+OLS Selected,Suburb_Balwyn North,0.007533554372896405
+OLS Selected,Method_SP,-0.007833276860774358
+OLS Selected,CouncilArea_Melton City Council,-0.03307382228736555
+OLS Selected,Suburb_Balwyn,0.014734655797992937
+OLS Selected,Suburb_Camberwell,0.0073852038493665605
+OLS Selected,Suburb_Kew,0.0013951438931942577
+OLS Selected,Suburb_Reservoir,-0.04289237861850672
+OLS Selected,Suburb_Brighton East,0.0024041972789371705
+OLS Selected,CouncilArea_Stonnington City Council,0.03280818060666983
+OLS Selected,Regionname_Western Victoria,-0.009613035539470433
+OLS Selected,CouncilArea_Manningham City Council,0.00667158923922186
+OLS Selected,CouncilArea_Monash City Council,0.007868903149327602
+OLS Selected,Suburb_Hampton,0.016325413661323385
+OLS Selected,Suburb_Craigieburn,-0.007040064107405176
+OLS Selected,Propertycount,0.0216280866300445
+OLS Selected,Suburb_Canterbury,0.0164423554262407
+OLS Selected,Suburb_Werribee,-0.01241422482261191
+OLS Selected,CouncilArea_Moreland City Council,-0.01903861945785728
+OLS Selected,Suburb_Glenroy,-0.025356830377764452
+OLS Selected,Suburb_Glen Iris,0.0015681864996155434
+OLS Selected,Suburb_Albert Park,0.018740938208301437
+OLS Selected,RoomsPerBathroom,0.019090178728993462
+OLS Selected,Suburb_Carlton,0.006475363111504873
+OLS Selected,Suburb_Carlton North,0.016132726989747485
+OLS Selected,Suburb_Carnegie,-0.0014099188336704994
+OLS Selected,Suburb_Caroline Springs,-0.00012880129774343614
+OLS Selected,Suburb_Carrum,0.010285860952425126
+OLS Selected,Suburb_Carrum Downs,-0.0035037980724177942
+OLS Selected,CouncilArea_Cardinia Shire Council,0.0013355943284254076
+Ridge CV,Intercept,13.722291268659204
+Ridge CV,Rooms,0.17000575895369077
+Ridge CV,Distance,-0.08448398306883043
+Ridge CV,Bedroom2,-0.020893563369936335
+Ridge CV,Bathroom,0.05677777939900778
+Ridge CV,Car,0.026351985831024605
+Ridge CV,Landsize,-0.0021660269512167167
+Ridge CV,BuildingArea,0.002056431395984575
+Ridge CV,YearBuilt,-0.033663788390114774
+Ridge CV,Propertycount,-0.005135461640762697
+Ridge CV,LogLandsize,0.05301096656184986
+Ridge CV,LogBuildingArea,0.027220884619449697
+Ridge CV,RoomsPerBathroom,0.009171216284223073
+Ridge CV,Suburb_Aberfeldie,0.007987823623526737
+Ridge CV,Suburb_Airport West,-0.010412985277310516
+Ridge CV,Suburb_Albanvale,-0.005881427654251031
+Ridge CV,Suburb_Albert Park,0.020110709252661865
+Ridge CV,Suburb_Albion,-0.007412315989622104
+Ridge CV,Suburb_Alphington,0.010355320084384737
+Ridge CV,Suburb_Altona,0.003137999051421302
+Ridge CV,Suburb_Altona Meadows,-0.010632650841316612
+Ridge CV,Suburb_Altona North,-0.01395846353431114
+Ridge CV,Suburb_Ardeer,-0.0068548033626912915
+Ridge CV,Suburb_Armadale,0.010974082802412174
+Ridge CV,Suburb_Ascot Vale,0.001834566337707495
+Ridge CV,Suburb_Ashburton,0.005837355352304953
+Ridge CV,Suburb_Ashwood,-0.0010453674859414563
+Ridge CV,Suburb_Aspendale,0.003853717483533494
+Ridge CV,Suburb_Aspendale Gardens,-0.00239702403680423
+Ridge CV,Suburb_Attwood,-0.0022735650643263563
+Ridge CV,Suburb_Avondale Heights,-0.013453148822929086
+Ridge CV,Suburb_Bacchus Marsh,-0.000810533282143204
+Ridge CV,Suburb_Balaclava,-0.0035279300992296456
+Ridge CV,Suburb_Balwyn,0.01992951264924959
+Ridge CV,Suburb_Balwyn North,0.013977345562040848
+Ridge CV,Suburb_Bayswater,-0.003958482212423799
+Ridge CV,Suburb_Bayswater North,-0.0036323278984994063
+Ridge CV,Suburb_Beaconsfield,0.0010685233919078398
+Ridge CV,Suburb_Beaconsfield Upper,0.0001561219237072846
+Ridge CV,Suburb_Beaumaris,0.006445561319593329
+Ridge CV,Suburb_Bellfield,-0.005316078745927648
+Ridge CV,Suburb_Bentleigh,0.007952664735363432
+Ridge CV,Suburb_Bentleigh East,0.0001229198358981027
+Ridge CV,Suburb_Berwick,0.0012703763077141694
+Ridge CV,Suburb_Black Rock,0.004937131290228054
+Ridge CV,Suburb_Blackburn,0.008802557664613377
+Ridge CV,Suburb_Blackburn North,-4.991068785408453e-05
+Ridge CV,Suburb_Blackburn South,0.001022687076781195
+Ridge CV,Suburb_Bonbeach,0.001843270929995561
+Ridge CV,Suburb_Boronia,-0.003439590252990545
+Ridge CV,Suburb_Box Hill,0.010219121961830962
+Ridge CV,Suburb_Braybrook,-0.012789263517042895
+Ridge CV,Suburb_Briar Hill,-0.00418585549574581
+Ridge CV,Suburb_Brighton,0.036716718749034045
+Ridge CV,Suburb_Brighton East,0.010323371152142392
+Ridge CV,Suburb_Broadmeadows,-0.012092946002876906
+Ridge CV,Suburb_Brookfield,-0.002559187441974919
+Ridge CV,Suburb_Brooklyn,-0.0018304080831387992
+Ridge CV,Suburb_Brunswick,0.01354071131880552
+Ridge CV,Suburb_Brunswick East,0.007062078173246011
+Ridge CV,Suburb_Brunswick West,-0.0015143724776233755
+Ridge CV,Suburb_Bulla,-0.0005009102516775404
+Ridge CV,Suburb_Bulleen,0.0004025206782533051
+Ridge CV,Suburb_Bullengarook,0.002643557335441673
+Ridge CV,Suburb_Bundoora,-0.016572192435996832
+Ridge CV,Suburb_Burnley,0.001806457000879648
+Ridge CV,Suburb_Burnside,-0.0026781300510484054
+Ridge CV,Suburb_Burnside Heights,-0.0045830018045175235
+Ridge CV,Suburb_Burwood,-0.0025857655785071
+Ridge CV,Suburb_Burwood East,0.0008567207900339041
+Ridge CV,Suburb_Cairnlea,-0.005670415893111769
+Ridge CV,Suburb_Camberwell,0.016074327937580405
+Ridge CV,Suburb_Campbellfield,-0.008826515299527129
+Ridge CV,Suburb_Canterbury,0.01834671418098018
+Ridge CV,Suburb_Carlton,0.007692022382536858
+Ridge CV,Suburb_Carlton North,0.014022720792705862
+Ridge CV,Suburb_Carnegie,-0.0004322491772930435
+Ridge CV,Suburb_Caroline Springs,-0.0057419744907735186
+Ridge CV,Suburb_Carrum,0.003281005554400612
+Ridge CV,Suburb_Carrum Downs,-0.00825397472542268
+Ridge CV,Suburb_Caulfield,-0.007215725715496024
+Ridge CV,Suburb_Caulfield East,-0.002500507855587716
+Ridge CV,Suburb_Caulfield North,0.0007270324660602635
+Ridge CV,Suburb_Caulfield South,0.0026263573959269394
+Ridge CV,Suburb_Chadstone,-0.005161366179734062
+Ridge CV,Suburb_Chelsea,0.004488962668795303
+Ridge CV,Suburb_Chelsea Heights,-0.005461054182991438
+Ridge CV,Suburb_Cheltenham,-0.01034641401970016
+Ridge CV,Suburb_Chirnside Park,-0.0006868735064674774
+Ridge CV,Suburb_Clarinda,-0.0035211578624215365
+Ridge CV,Suburb_Clayton,0.003669634707394088
+Ridge CV,Suburb_Clayton South,-0.0016593390113674815
+Ridge CV,Suburb_Clifton Hill,0.004874261819577911
+Ridge CV,Suburb_Clyde North,0.00018576444078641786
+Ridge CV,Suburb_Coburg,-0.002833754534059835
+Ridge CV,Suburb_Coburg North,-0.01216849894399272
+Ridge CV,Suburb_Collingwood,0.0035470853730092153
+Ridge CV,Suburb_Coolaroo,-0.0072012014516440025
+Ridge CV,Suburb_Craigieburn,-0.02353328371907495
+Ridge CV,Suburb_Cranbourne,-0.004448468668912106
+Ridge CV,Suburb_Cranbourne East,-0.0024144445788711675
+Ridge CV,Suburb_Cranbourne North,-0.0035541201128745873
+Ridge CV,Suburb_Cranbourne West,-0.003361728786775656
+Ridge CV,Suburb_Cremorne,0.001453640645498805
+Ridge CV,Suburb_Croydon,-0.0029072554049159
+Ridge CV,Suburb_Croydon Hills,-0.0022886985763580997
+Ridge CV,Suburb_Croydon North,-0.00350983434427053
+Ridge CV,Suburb_Croydon South,-0.000722420515715123
+Ridge CV,Suburb_Dallas,-0.015360509227422858
+Ridge CV,Suburb_Dandenong,-0.005186450785618183
+Ridge CV,Suburb_Dandenong North,-0.0072739990899489855
+Ridge CV,Suburb_Darley,-0.0019480356111415144
+Ridge CV,Suburb_Deepdene,0.002434267719143337
+Ridge CV,Suburb_Deer Park,-0.010497771376118886
+Ridge CV,Suburb_Delahey,-0.008415681647273241
+Ridge CV,Suburb_Derrimut,-0.005767501154440125
+Ridge CV,Suburb_Diamond Creek,0.00044148763974039256
+Ridge CV,Suburb_Diggers Rest,-0.00606722095915013
+Ridge CV,Suburb_Dingley Village,-0.003804562864502131
+Ridge CV,Suburb_Docklands,-0.0015653781980181033
+Ridge CV,Suburb_Doncaster,0.00841261303405754
+Ridge CV,Suburb_Doncaster East,0.007659423306360361
+Ridge CV,Suburb_Donvale,0.0024090750551930113
+Ridge CV,Suburb_Doreen,-0.008073225849304439
+Ridge CV,Suburb_Doveton,-0.006566612676231854
+Ridge CV,Suburb_Eaglemont,0.010099240349806046
+Ridge CV,Suburb_East Melbourne,0.014145831314246248
+Ridge CV,Suburb_Edithvale,0.003805782487882783
+Ridge CV,Suburb_Elsternwick,0.0066415764939107575
+Ridge CV,Suburb_Eltham,-0.0039138376610128095
+Ridge CV,Suburb_Eltham North,-0.006150144358759628
+Ridge CV,Suburb_Elwood,0.007883729327142491
+Ridge CV,Suburb_Emerald,-0.0019860733520461462
+Ridge CV,Suburb_Endeavour Hills,-0.004890935536687524
+Ridge CV,Suburb_Epping,-0.01532548228242212
+Ridge CV,Suburb_Essendon,0.013611692344793414
+Ridge CV,Suburb_Essendon North,3.1391414933637564e-05
+Ridge CV,Suburb_Essendon West,0.0001506692857524237
+Ridge CV,Suburb_Eumemmerring,-0.0018228876208017796
+Ridge CV,Suburb_Fairfield,0.010352046216602557
+Ridge CV,Suburb_Fawkner,-0.00793596705574666
+Ridge CV,Suburb_Fawkner Lot,-0.004631122277003028
+Ridge CV,Suburb_Ferntree Gully,-0.0026019994620184147
+Ridge CV,Suburb_Ferny Creek,-0.000354501630284066
+Ridge CV,Suburb_Fitzroy,0.012518914623108378
+Ridge CV,Suburb_Fitzroy North,0.022476305824912446
+Ridge CV,Suburb_Flemington,-0.00750878144672224
+Ridge CV,Suburb_Footscray,-0.006295730882666904
+Ridge CV,Suburb_Forest Hill,-0.00327679586697441
+Ridge CV,Suburb_Frankston,-0.0026617752865170977
+Ridge CV,Suburb_Frankston North,-0.0059906144303160545
+Ridge CV,Suburb_Frankston South,0.005948136198532669
+Ridge CV,Suburb_Gardenvale,-0.003925210372240279
+Ridge CV,Suburb_Gisborne,-0.0008425444557328448
+Ridge CV,Suburb_Gisborne South,0.0026593313201992647
+Ridge CV,Suburb_Gladstone Park,-0.008095550450092333
+Ridge CV,Suburb_Glen Huntly,-0.0059226911634168615
+Ridge CV,Suburb_Glen Iris,0.01034573371449863
+Ridge CV,Suburb_Glen Waverley,0.01615313531457546
+Ridge CV,Suburb_Glenroy,-0.02868280973632619
+Ridge CV,Suburb_Gowanbrae,-0.009073592977688056
+Ridge CV,Suburb_Greensborough,-0.006956855894416702
+Ridge CV,Suburb_Greenvale,-0.006770156903890255
+Ridge CV,Suburb_Hadfield,-0.015089381941989388
+Ridge CV,Suburb_Hallam,-0.00012877034385918237
+Ridge CV,Suburb_Hampton,0.01833863058722249
+Ridge CV,Suburb_Hampton East,-0.0036231656336873416
+Ridge CV,Suburb_Hampton Park,-0.003672671269380303
+Ridge CV,Suburb_Hawthorn,-0.00064718340838746
+Ridge CV,Suburb_Hawthorn East,0.006778288271785753
+Ridge CV,Suburb_Healesville,0.0007901028203073893
+Ridge CV,Suburb_Heatherton,-0.0002149735370976282
+Ridge CV,Suburb_Heathmont,-0.0005208935403648785
+Ridge CV,Suburb_Heidelberg,0.0009903638080480319
+Ridge CV,Suburb_Heidelberg Heights,-0.013915939772493518
+Ridge CV,Suburb_Heidelberg West,-0.02110270058838725
+Ridge CV,Suburb_Highett,-0.001210395479886212
+Ridge CV,Suburb_Hillside,-0.012274399926205553
+Ridge CV,Suburb_Hoppers Crossing,-0.01687961976501815
+Ridge CV,Suburb_Hughesdale,-0.00150019372344331
+Ridge CV,Suburb_Huntingdale,-0.0025760269887699578
+Ridge CV,Suburb_Hurstbridge,-0.002056701654762406
+Ridge CV,Suburb_Ivanhoe,0.011480809676758196
+Ridge CV,Suburb_Ivanhoe East,0.016058082008689592
+Ridge CV,Suburb_Jacana,-0.013657383926164272
+Ridge CV,Suburb_Kalkallo,-0.0008760416640356517
+Ridge CV,Suburb_Kealba,-0.015163964963179266
+Ridge CV,Suburb_Keilor,-0.0013610224719776771
+Ridge CV,Suburb_Keilor Downs,-0.008489242041883864
+Ridge CV,Suburb_Keilor East,0.0008041550053333403
+Ridge CV,Suburb_Keilor Lodge,-0.0012802207639509115
+Ridge CV,Suburb_Keilor Park,-0.005526306544769777
+Ridge CV,Suburb_Kensington,-0.004946767082031128
+Ridge CV,Suburb_Kew,0.014536382822811824
+Ridge CV,Suburb_Kew East,0.0056108085224874935
+Ridge CV,Suburb_Keysborough,-0.001454674102698904
+Ridge CV,Suburb_Kilsyth,-0.0028199135863543226
+Ridge CV,Suburb_Kings Park,-0.007266521517890139
+Ridge CV,Suburb_Kingsbury,-0.008368920145906816
+Ridge CV,Suburb_Kingsville,0.0007198194295736415
+Ridge CV,Suburb_Knoxfield,-0.0018147036929824802
+Ridge CV,Suburb_Kooyong,0.002623526376661033
+Ridge CV,Suburb_Kurunjang,-0.009452345186241932
+Ridge CV,Suburb_Lalor,-0.008402383862764136
+Ridge CV,Suburb_Langwarrin,-0.0028145428448070734
+Ridge CV,Suburb_Laverton,-0.006563426145781917
+Ridge CV,Suburb_Lilydale,-0.0011961997469407525
+Ridge CV,Suburb_Lower Plenty,-0.00240121498426395
+Ridge CV,Suburb_Lynbrook,-0.0012791200532419203
+Ridge CV,Suburb_Lysterfield,-4.637911400013192e-05
+Ridge CV,Suburb_MacLeod,-0.0011462741287091979
+Ridge CV,Suburb_Maidstone,-0.009947851853305326
+Ridge CV,Suburb_Malvern,0.01934653445410272
+Ridge CV,Suburb_Malvern East,0.005605248200823927
+Ridge CV,Suburb_Maribyrnong,-0.004017902171825635
+Ridge CV,Suburb_McKinnon,0.005670466934400446
+Ridge CV,Suburb_Meadow Heights,-0.014537641606269509
+Ridge CV,Suburb_Melbourne,0.009631921401562599
+Ridge CV,Suburb_Melton,-0.008813920722397233
+Ridge CV,Suburb_Melton South,-0.010277831413657854
+Ridge CV,Suburb_Melton West,-0.00999515994171178
+Ridge CV,Suburb_Mentone,0.007088161604689545
+Ridge CV,Suburb_Mernda,-0.011985534506122369
+Ridge CV,Suburb_Mickleham,-0.00561635746838212
+Ridge CV,Suburb_Middle Park,0.015947481037847502
+Ridge CV,Suburb_Mill Park,-0.011625940124670305
+Ridge CV,Suburb_Mitcham,0.0013876345389455384
+Ridge CV,Suburb_Monbulk,-0.0010875649868902083
+Ridge CV,Suburb_Mont Albert,0.01229446560339251
+Ridge CV,Suburb_Montmorency,-0.004602490730540609
+Ridge CV,Suburb_Moonee Ponds,0.010640028599500593
+Ridge CV,Suburb_Moorabbin,-0.00566444565778595
+Ridge CV,Suburb_Mooroolbark,-0.0028621836411138967
+Ridge CV,Suburb_Mordialloc,0.00652220434153277
+Ridge CV,Suburb_Mount Evelyn,-0.0026681391456958195
+Ridge CV,Suburb_Mount Waverley,0.015472376706288673
+Ridge CV,Suburb_Mulgrave,-0.004100121934933792
+Ridge CV,Suburb_Murrumbeena,-3.910528947689217e-05
+Ridge CV,Suburb_Narre Warren,-0.003119281192427736
+Ridge CV,Suburb_New Gisborne,-0.001559919872807835
+Ridge CV,Suburb_Newport,0.0012050052787141068
+Ridge CV,Suburb_Niddrie,0.00402818797283977
+Ridge CV,Suburb_Noble Park,-0.0037457848414226788
+Ridge CV,Suburb_North Melbourne,0.005450759798447859
+Ridge CV,Suburb_North Warrandyte,0.0014472698043590628
+Ridge CV,Suburb_Northcote,0.02470498546001088
+Ridge CV,Suburb_Notting Hill,-0.002209076747955956
+Ridge CV,Suburb_Nunawading,0.0009261706382815745
+Ridge CV,Suburb_Oak Park,-0.004493063169580827
+Ridge CV,Suburb_Oakleigh,-0.006321355265419809
+Ridge CV,Suburb_Oakleigh East,-0.0022613657237586034
+Ridge CV,Suburb_Oakleigh South,-0.0029037164164758367
+Ridge CV,Suburb_Officer,-0.0019617104204161053
+Ridge CV,Suburb_Ormond,0.004213930671692656
+Ridge CV,Suburb_Pakenham,-0.003269016666911183
+Ridge CV,Suburb_Parkdale,0.010922143082197881
+Ridge CV,Suburb_Parkville,0.009458745194567872
+Ridge CV,Suburb_Pascoe Vale,-0.011989005558600909
+Ridge CV,Suburb_Patterson Lakes,-0.0009521989909061455
+Ridge CV,Suburb_Plumpton,-0.0011974471400175905
+Ridge CV,Suburb_Point Cook,-0.00967307665403762
+Ridge CV,Suburb_Port Melbourne,0.015145981163224591
+Ridge CV,Suburb_Prahran,-0.0007288854620537882
+Ridge CV,Suburb_Preston,-0.004694441568718075
+Ridge CV,Suburb_Princes Hill,0.00588131546915811
+Ridge CV,Suburb_Research,0.0009113294860266964
+Ridge CV,Suburb_Reservoir,-0.027039056218606812
+Ridge CV,Suburb_Richmond,0.008424256937347089
+Ridge CV,Suburb_Riddells Creek,-0.00024591076500984877
+Ridge CV,Suburb_Ringwood,0.0027283639701241387
+Ridge CV,Suburb_Ringwood East,0.00010754118344986885
+Ridge CV,Suburb_Ringwood North,-0.004593053186572796
+Ridge CV,Suburb_Ripponlea,-0.002176518100443737
+Ridge CV,Suburb_Rockbank,-0.0025552382616960707
+Ridge CV,Suburb_Rosanna,-0.003341730735761913
+Ridge CV,Suburb_Rowville,-0.002824280068783269
+Ridge CV,Suburb_Roxburgh Park,-0.01840960067974809
+Ridge CV,Suburb_Sandhurst,-0.0016504878963764396
+Ridge CV,Suburb_Sandringham,0.0077067559816703214
+Ridge CV,Suburb_Scoresby,0.0003913829058810843
+Ridge CV,Suburb_Seabrook,-0.004919353767729107
+Ridge CV,Suburb_Seaford,-0.0012594836784419901
+Ridge CV,Suburb_Seaholme,-0.0003923802433603518
+Ridge CV,Suburb_Seddon,0.004492879242028261
+Ridge CV,Suburb_Silvan,0.0020334446860079823
+Ridge CV,Suburb_Skye,-0.0038646977006038074
+Ridge CV,Suburb_South Kingsville,-0.0034110589602743013
+Ridge CV,Suburb_South Melbourne,0.006827422845073934
+Ridge CV,Suburb_South Morang,-0.01337134473352733
+Ridge CV,Suburb_South Yarra,0.00950839478690766
+Ridge CV,Suburb_Southbank,-0.005765079966148507
+Ridge CV,Suburb_Spotswood,0.00026205880890664107
+Ridge CV,Suburb_Springvale,0.0010333117132406836
+Ridge CV,Suburb_Springvale South,-0.0005420206802164792
+Ridge CV,Suburb_St Albans,-0.009169277160369653
+Ridge CV,Suburb_St Helena,-0.0049948426243336145
+Ridge CV,Suburb_St Kilda,-0.006241246623775469
+Ridge CV,Suburb_Strathmore,0.005674037997858052
+Ridge CV,Suburb_Strathmore Heights,-0.0047701323025949385
+Ridge CV,Suburb_Sunbury,-0.010875837936339039
+Ridge CV,Suburb_Sunshine,-0.003705950229467398
+Ridge CV,Suburb_Sunshine North,-0.01364020027006161
+Ridge CV,Suburb_Sunshine West,-0.020487243615349312
+Ridge CV,Suburb_Surrey Hills,0.009034280594610665
+Ridge CV,Suburb_Sydenham,-0.007843745229652473
+Ridge CV,Suburb_Tarneit,-0.009619504864270458
+Ridge CV,Suburb_Taylors Hill,-0.0060967118853813805
+Ridge CV,Suburb_Taylors Lakes,-0.009444216416415458
+Ridge CV,Suburb_Tecoma,0.00032199107047196056
+Ridge CV,Suburb_Templestowe,0.006293727837720138
+Ridge CV,Suburb_Templestowe Lower,-0.002224013099397589
+Ridge CV,Suburb_The Basin,-0.0029981247127473243
+Ridge CV,Suburb_Thomastown,-0.006306293263408297
+Ridge CV,Suburb_Thornbury,0.01072852071032332
+Ridge CV,Suburb_Toorak,0.020210315339486737
+Ridge CV,Suburb_Travancore,0.0019484084334814079
+Ridge CV,Suburb_Truganina,-0.006468680630633823
+Ridge CV,Suburb_Tullamarine,-0.005231544854190293
+Ridge CV,Suburb_Upwey,-0.0004654882572750885
+Ridge CV,Suburb_Vermont,0.0008933858872253359
+Ridge CV,Suburb_Vermont South,-0.0020500899305082973
+Ridge CV,Suburb_Viewbank,-0.007668115364700542
+Ridge CV,Suburb_Wallan,-0.0028531789915192864
+Ridge CV,Suburb_Wantirna,-0.004169009105459571
+Ridge CV,Suburb_Wantirna South,-0.000782859310370178
+Ridge CV,Suburb_Warrandyte,0.0005787781980049926
+Ridge CV,Suburb_Warranwood,-0.0018918968742458338
+Ridge CV,Suburb_Waterways,0.0002424521545257427
+Ridge CV,Suburb_Watsonia,-0.0076888448651751375
+Ridge CV,Suburb_Watsonia North,-0.008188542608429878
+Ridge CV,Suburb_Wattle Glen,0.0009711682624990645
+Ridge CV,Suburb_Werribee,-0.02263566970642843
+Ridge CV,Suburb_Werribee South,-0.004259104279853752
+Ridge CV,Suburb_West Footscray,-0.00818265210512008
+Ridge CV,Suburb_West Melbourne,0.004954798958050578
+Ridge CV,Suburb_Westmeadows,-0.007424091177523725
+Ridge CV,Suburb_Wheelers Hill,-0.0003927692194698031
+Ridge CV,Suburb_Whittlesea,-0.0018235713799376473
+Ridge CV,Suburb_Williams Landing,-0.0018747521967102025
+Ridge CV,Suburb_Williamstown,0.018686641261102404
+Ridge CV,Suburb_Williamstown North,-0.0010619557721836036
+Ridge CV,Suburb_Windsor,0.0031810077015036885
+Ridge CV,Suburb_Wollert,-0.009588526610326603
+Ridge CV,Suburb_Wonga Park,0.0017827372459739798
+Ridge CV,Suburb_Wyndham Vale,-0.009433555351005358
+Ridge CV,Suburb_Yallambie,-0.009594663878128412
+Ridge CV,Suburb_Yarra Glen,-0.000444509643491365
+Ridge CV,Suburb_Yarraville,0.006956113203250914
+Ridge CV,Suburb_croydon,-0.0009690917566712409
+Ridge CV,Suburb_viewbank,0.00011077638334256369
+Ridge CV,Type_t,-0.04615113973550489
+Ridge CV,Type_u,-0.1812545053144616
+Ridge CV,Method_S,0.03335370256765303
+Ridge CV,Method_SA,0.0028787530309765806
+Ridge CV,Method_SP,0.009072868692310049
+Ridge CV,Method_VB,-0.002446402857994882
+Ridge CV,CouncilArea_Bayside City Council,0.0302989977773283
+Ridge CV,CouncilArea_Boroondara City Council,0.038699246311685594
+Ridge CV,CouncilArea_Brimbank City Council,-0.0356959758941591
+Ridge CV,CouncilArea_Cardinia Shire Council,-0.003454214405483831
+Ridge CV,CouncilArea_Casey City Council,-0.008427305459531123
+Ridge CV,CouncilArea_Darebin City Council,-0.005642949885191767
+Ridge CV,CouncilArea_Frankston City Council,-0.005278003553129343
+Ridge CV,CouncilArea_Glen Eira City Council,0.005152562172295723
+Ridge CV,CouncilArea_Greater Dandenong City Council,-0.007738491842856178
+Ridge CV,CouncilArea_Hobsons Bay City Council,0.0007744350772966621
+Ridge CV,CouncilArea_Hume City Council,-0.04433528712019931
+Ridge CV,CouncilArea_Kingston City Council,0.005027695756668929
+Ridge CV,CouncilArea_Knox City Council,-0.007467623528583409
+Ridge CV,CouncilArea_Macedon Ranges Shire Council,0.00045131244735542044
+Ridge CV,CouncilArea_Manningham City Council,0.008171071229137404
+Ridge CV,CouncilArea_Maribyrnong City Council,-0.009686794607357996
+Ridge CV,CouncilArea_Maroondah City Council,-0.0035762659454733484
+Ridge CV,CouncilArea_Melbourne City Council,0.02062875623971568
+Ridge CV,CouncilArea_Melton City Council,-0.02231780368346579
+Ridge CV,CouncilArea_Mitchell Shire Council,-0.0028531789915193007
+Ridge CV,CouncilArea_Monash City Council,0.0062295009763947105
+Ridge CV,CouncilArea_Moonee Valley City Council,0.008599506472496523
+Ridge CV,CouncilArea_Moorabool Shire Council,-0.0016760433618970524
+Ridge CV,CouncilArea_Moreland City Council,-0.009038138493255821
+Ridge CV,CouncilArea_Nillumbik Shire Council,-0.00490793512078
+Ridge CV,CouncilArea_Port Phillip City Council,0.013210434432860761
+Ridge CV,CouncilArea_Stonnington City Council,0.02380358159621252
+Ridge CV,CouncilArea_Whitehorse City Council,0.007211099245717107
+Ridge CV,CouncilArea_Whittlesea City Council,-0.02959218837378179
+Ridge CV,CouncilArea_Wyndham City Council,-0.03259762940463725
+Ridge CV,CouncilArea_Yarra City Council,0.02496351600850475
+Ridge CV,CouncilArea_Yarra Ranges Shire Council,-0.003151567215478456
+Ridge CV,Regionname_Eastern Victoria,-0.0051918906811029945
+Ridge CV,Regionname_Northern Metropolitan,-0.02465023494419298
+Ridge CV,Regionname_Northern Victoria,-0.01193026636120826
+Ridge CV,Regionname_South-Eastern Metropolitan,-0.002958826526485514
+Ridge CV,Regionname_Southern Metropolitan,0.05549235190254884
+Ridge CV,Regionname_Western Metropolitan,-0.0348361150683458
+Ridge CV,Regionname_Western Victoria,-0.013783906245317196
+Lasso CV,Intercept,13.722291268659204
+Lasso CV,Rooms,0.19421596260849158
+Lasso CV,Distance,-0.17163111931502012
+Lasso CV,Bedroom2,-0.03382745148115302
+Lasso CV,Bathroom,0.04827501068876763
+Lasso CV,Car,0.02475531554406714
+Lasso CV,Landsize,0.0
+Lasso CV,BuildingArea,0.0
+Lasso CV,YearBuilt,-0.03199162756059274
+Lasso CV,Propertycount,0.0
+Lasso CV,LogLandsize,0.05172868184112312
+Lasso CV,LogBuildingArea,0.02658417543468385
+Lasso CV,RoomsPerBathroom,0.0
+Lasso CV,Suburb_Aberfeldie,0.006898604629231813
+Lasso CV,Suburb_Airport West,-0.004826974876961124
+Lasso CV,Suburb_Albanvale,-0.0009169156810528923
+Lasso CV,Suburb_Albert Park,0.015041792094893692
+Lasso CV,Suburb_Albion,-0.0
+Lasso CV,Suburb_Alphington,0.007564787300910567
+Lasso CV,Suburb_Altona,0.003979981002838977
+Lasso CV,Suburb_Altona Meadows,-0.006688086845563844
+Lasso CV,Suburb_Altona North,-0.011617070097981748
+Lasso CV,Suburb_Ardeer,-0.000697115525944521
+Lasso CV,Suburb_Armadale,0.0026548975242219877
+Lasso CV,Suburb_Ascot Vale,-0.0
+Lasso CV,Suburb_Ashburton,0.0
+Lasso CV,Suburb_Ashwood,-0.0
+Lasso CV,Suburb_Aspendale,0.004788517650294439
+Lasso CV,Suburb_Aspendale Gardens,-0.0
+Lasso CV,Suburb_Attwood,8.457939096984594e-05
+Lasso CV,Suburb_Avondale Heights,-0.010419697310765285
+Lasso CV,Suburb_Bacchus Marsh,-0.0
+Lasso CV,Suburb_Balaclava,-0.002014515064932966
+Lasso CV,Suburb_Balwyn,0.009886613317802866
+Lasso CV,Suburb_Balwyn North,0.0024512917106377743
+Lasso CV,Suburb_Bayswater,-0.0
+Lasso CV,Suburb_Bayswater North,-0.0
+Lasso CV,Suburb_Beaconsfield,0.000602929428335306
+Lasso CV,Suburb_Beaconsfield Upper,0.0
+Lasso CV,Suburb_Beaumaris,0.004263556633008233
+Lasso CV,Suburb_Bellfield,-0.004494176236059244
+Lasso CV,Suburb_Bentleigh,0.005707885455012496
+Lasso CV,Suburb_Bentleigh East,0.0
+Lasso CV,Suburb_Berwick,0.0028652184172971063
+Lasso CV,Suburb_Black Rock,0.0032170593791152366
+Lasso CV,Suburb_Blackburn,0.006504205181762619
+Lasso CV,Suburb_Blackburn North,-0.0
+Lasso CV,Suburb_Blackburn South,0.0
+Lasso CV,Suburb_Bonbeach,0.003331655409375697
+Lasso CV,Suburb_Boronia,-0.0
+Lasso CV,Suburb_Box Hill,0.007443177282410801
+Lasso CV,Suburb_Braybrook,-0.010041908934380029
+Lasso CV,Suburb_Briar Hill,-0.000997961375688438
+Lasso CV,Suburb_Brighton,0.027023054146173682
+Lasso CV,Suburb_Brighton East,0.0
+Lasso CV,Suburb_Broadmeadows,-0.001215540720171428
+Lasso CV,Suburb_Brookfield,-0.0
+Lasso CV,Suburb_Brooklyn,0.0003874888602774136
+Lasso CV,Suburb_Brunswick,0.0053841067385354225
+Lasso CV,Suburb_Brunswick East,0.0009577634267729656
+Lasso CV,Suburb_Brunswick West,-0.0033455311257790383
+Lasso CV,Suburb_Bulla,0.0
+Lasso CV,Suburb_Bulleen,-0.0
+Lasso CV,Suburb_Bullengarook,0.0006786330518622111
+Lasso CV,Suburb_Bundoora,-0.010969299906054518
+Lasso CV,Suburb_Burnley,0.0
+Lasso CV,Suburb_Burnside,-0.0
+Lasso CV,Suburb_Burnside Heights,-0.0
+Lasso CV,Suburb_Burwood,-0.00147475224597114
+Lasso CV,Suburb_Burwood East,0.0
+Lasso CV,Suburb_Cairnlea,-0.0
+Lasso CV,Suburb_Camberwell,0.0032339706962362376
+Lasso CV,Suburb_Campbellfield,-0.0019318286478960504
+Lasso CV,Suburb_Canterbury,0.011961018619036845
+Lasso CV,Suburb_Carlton,0.005454541289476742
+Lasso CV,Suburb_Carlton North,0.013029112029451985
+Lasso CV,Suburb_Carnegie,-0.0
+Lasso CV,Suburb_Caroline Springs,-0.0
+Lasso CV,Suburb_Carrum,0.00844121888508523
+Lasso CV,Suburb_Carrum Downs,-0.0015275841062114422
+Lasso CV,Suburb_Caulfield,-0.006467612371237218
+Lasso CV,Suburb_Caulfield East,-0.0010655579542229669
+Lasso CV,Suburb_Caulfield North,-0.0
+Lasso CV,Suburb_Caulfield South,0.0
+Lasso CV,Suburb_Chadstone,-0.0025379528190064594
+Lasso CV,Suburb_Chelsea,0.00842841926845557
+Lasso CV,Suburb_Chelsea Heights,-0.0
+Lasso CV,Suburb_Cheltenham,-0.008817334953473678
+Lasso CV,Suburb_Chirnside Park,0.0
+Lasso CV,Suburb_Clarinda,-0.0006001804829986388
+Lasso CV,Suburb_Clayton,0.004388498460457427
+Lasso CV,Suburb_Clayton South,-0.0
+Lasso CV,Suburb_Clifton Hill,0.0003480758975183524
+Lasso CV,Suburb_Clyde North,0.0004222409084357039
+Lasso CV,Suburb_Coburg,-0.002787237157783906
+Lasso CV,Suburb_Coburg North,-0.010705322219411855
+Lasso CV,Suburb_Collingwood,0.0
+Lasso CV,Suburb_Coolaroo,-0.0015093907364970235
+Lasso CV,Suburb_Craigieburn,-0.0018973315011948494
+Lasso CV,Suburb_Cranbourne,-0.0
+Lasso CV,Suburb_Cranbourne East,-0.0
+Lasso CV,Suburb_Cranbourne North,-0.0
+Lasso CV,Suburb_Cranbourne West,-0.0
+Lasso CV,Suburb_Cremorne,-0.0
+Lasso CV,Suburb_Croydon,0.0
+Lasso CV,Suburb_Croydon Hills,-0.0
+Lasso CV,Suburb_Croydon North,-0.0
+Lasso CV,Suburb_Croydon South,0.0
+Lasso CV,Suburb_Dallas,-0.007957725507888636
+Lasso CV,Suburb_Dandenong,-0.0007381519433174065
+Lasso CV,Suburb_Dandenong North,-0.0032429448504824755
+Lasso CV,Suburb_Darley,-0.0
+Lasso CV,Suburb_Deepdene,0.0
+Lasso CV,Suburb_Deer Park,-0.002313952012249263
+Lasso CV,Suburb_Delahey,-0.0007227874156966865
+Lasso CV,Suburb_Derrimut,-0.0
+Lasso CV,Suburb_Diamond Creek,-0.0
+Lasso CV,Suburb_Diggers Rest,-0.0
+Lasso CV,Suburb_Dingley Village,0.0
+Lasso CV,Suburb_Docklands,-0.0011632901513866927
+Lasso CV,Suburb_Doncaster,0.006662311788494037
+Lasso CV,Suburb_Doncaster East,0.006598049411999224
+Lasso CV,Suburb_Donvale,0.001768847898945096
+Lasso CV,Suburb_Doreen,-0.0075782820995663365
+Lasso CV,Suburb_Doveton,-0.0026368028776440405
+Lasso CV,Suburb_Eaglemont,0.007407853906249848
+Lasso CV,Suburb_East Melbourne,0.012751823062819082
+Lasso CV,Suburb_Edithvale,0.007701815969197247
+Lasso CV,Suburb_Elsternwick,0.001755509762335844
+Lasso CV,Suburb_Eltham,-0.0
+Lasso CV,Suburb_Eltham North,-0.0025857259683181788
+Lasso CV,Suburb_Elwood,0.005677790160442393
+Lasso CV,Suburb_Emerald,-0.0
+Lasso CV,Suburb_Endeavour Hills,-0.0012774496283494213
+Lasso CV,Suburb_Epping,-0.0012537452909463212
+Lasso CV,Suburb_Essendon,0.012259041792129978
+Lasso CV,Suburb_Essendon North,0.0
+Lasso CV,Suburb_Essendon West,0.0
+Lasso CV,Suburb_Eumemmerring,-0.0
+Lasso CV,Suburb_Fairfield,0.007726990407738913
+Lasso CV,Suburb_Fawkner,0.0015809366368734503
+Lasso CV,Suburb_Fawkner Lot,-0.003340287313464583
+Lasso CV,Suburb_Ferntree Gully,0.0
+Lasso CV,Suburb_Ferny Creek,0.0
+Lasso CV,Suburb_Fitzroy,0.007183096330803434
+Lasso CV,Suburb_Fitzroy North,0.01631869362435368
+Lasso CV,Suburb_Flemington,-0.0043615245900312525
+Lasso CV,Suburb_Footscray,-0.00643990596441891
+Lasso CV,Suburb_Forest Hill,-0.0007221125328529346
+Lasso CV,Suburb_Frankston,0.00672287606595152
+Lasso CV,Suburb_Frankston North,-0.000409231018855999
+Lasso CV,Suburb_Frankston South,0.012494381334515208
+Lasso CV,Suburb_Gardenvale,-0.0025687494082537394
+Lasso CV,Suburb_Gisborne,0.0
+Lasso CV,Suburb_Gisborne South,0.001013958472815094
+Lasso CV,Suburb_Gladstone Park,-0.0009413309990821872
+Lasso CV,Suburb_Glen Huntly,-0.004368837889430112
+Lasso CV,Suburb_Glen Iris,-0.0
+Lasso CV,Suburb_Glen Waverley,0.020366425351403344
+Lasso CV,Suburb_Glenroy,-0.0245032334780858
+Lasso CV,Suburb_Gowanbrae,-0.007327788083610494
+Lasso CV,Suburb_Greensborough,0.0
+Lasso CV,Suburb_Greenvale,0.004023853012145142
+Lasso CV,Suburb_Hadfield,-0.011986361800328211
+Lasso CV,Suburb_Hallam,8.061838600157099e-06
+Lasso CV,Suburb_Hampton,0.012800931633237393
+Lasso CV,Suburb_Hampton East,-0.0037961674034431955
+Lasso CV,Suburb_Hampton Park,-0.0
+Lasso CV,Suburb_Hawthorn,-0.01355751750504912
+Lasso CV,Suburb_Hawthorn East,-0.00030143567055060085
+Lasso CV,Suburb_Healesville,0.0004162261929542117
+Lasso CV,Suburb_Heatherton,0.0
+Lasso CV,Suburb_Heathmont,0.0
+Lasso CV,Suburb_Heidelberg,-0.0
+Lasso CV,Suburb_Heidelberg Heights,-0.01477999248067635
+Lasso CV,Suburb_Heidelberg West,-0.02273104561668488
+Lasso CV,Suburb_Highett,-0.00019655894779594654
+Lasso CV,Suburb_Hillside,-0.0003371929561177868
+Lasso CV,Suburb_Hoppers Crossing,-0.0
+Lasso CV,Suburb_Hughesdale,-0.0
+Lasso CV,Suburb_Huntingdale,-0.00021153139417065916
+Lasso CV,Suburb_Hurstbridge,-0.0002680594302598043
+Lasso CV,Suburb_Ivanhoe,0.005451017684329969
+Lasso CV,Suburb_Ivanhoe East,0.012791394813556754
+Lasso CV,Suburb_Jacana,-0.004043951826704269
+Lasso CV,Suburb_Kalkallo,0.0
+Lasso CV,Suburb_Kealba,-0.00707622954893027
+Lasso CV,Suburb_Keilor,0.0007877491315892345
+Lasso CV,Suburb_Keilor Downs,-0.0
+Lasso CV,Suburb_Keilor East,0.011500900476858422
+Lasso CV,Suburb_Keilor Lodge,0.0
+Lasso CV,Suburb_Keilor Park,-0.0
+Lasso CV,Suburb_Kensington,-0.0016330101582620134
+Lasso CV,Suburb_Kew,-0.0
+Lasso CV,Suburb_Kew East,-0.0
+Lasso CV,Suburb_Keysborough,0.0
+Lasso CV,Suburb_Kilsyth,0.0
+Lasso CV,Suburb_Kings Park,-0.0017974393527216673
+Lasso CV,Suburb_Kingsbury,-0.004417449911847429
+Lasso CV,Suburb_Kingsville,0.0
+Lasso CV,Suburb_Knoxfield,-0.0
+Lasso CV,Suburb_Kooyong,0.0
+Lasso CV,Suburb_Kurunjang,-0.001604025478764944
+Lasso CV,Suburb_Lalor,-0.0
+Lasso CV,Suburb_Langwarrin,0.0
+Lasso CV,Suburb_Laverton,-0.0032427845518811092
+Lasso CV,Suburb_Lilydale,-0.0
+Lasso CV,Suburb_Lower Plenty,-0.0
+Lasso CV,Suburb_Lynbrook,-0.0
+Lasso CV,Suburb_Lysterfield,0.0
+Lasso CV,Suburb_MacLeod,0.00032871325175852967
+Lasso CV,Suburb_Maidstone,-0.008074990407220529
+Lasso CV,Suburb_Malvern,0.01196238543744288
+Lasso CV,Suburb_Malvern East,0.0
+Lasso CV,Suburb_Maribyrnong,-0.0030631569004362365
+Lasso CV,Suburb_McKinnon,0.0035926956686913214
+Lasso CV,Suburb_Meadow Heights,-0.004154738558462773
+Lasso CV,Suburb_Melbourne,0.007649624233842035
+Lasso CV,Suburb_Melton,-0.0
+Lasso CV,Suburb_Melton South,-0.0
+Lasso CV,Suburb_Melton West,-0.0
+Lasso CV,Suburb_Mentone,0.010029976502511672
+Lasso CV,Suburb_Mernda,0.0
+Lasso CV,Suburb_Mickleham,-0.0
+Lasso CV,Suburb_Middle Park,0.011938479390575385
+Lasso CV,Suburb_Mill Park,-0.0
+Lasso CV,Suburb_Mitcham,0.0012894053449230781
+Lasso CV,Suburb_Monbulk,-0.0
+Lasso CV,Suburb_Mont Albert,0.008941449416154615
+Lasso CV,Suburb_Montmorency,-0.0005404930420246814
+Lasso CV,Suburb_Moonee Ponds,0.007806283536436115
+Lasso CV,Suburb_Moorabbin,-0.003963815171765882
+Lasso CV,Suburb_Mooroolbark,-0.0
+Lasso CV,Suburb_Mordialloc,0.009325388542840022
+Lasso CV,Suburb_Mount Evelyn,-0.0
+Lasso CV,Suburb_Mount Waverley,0.01753817521191596
+Lasso CV,Suburb_Mulgrave,0.0
+Lasso CV,Suburb_Murrumbeena,-0.0
+Lasso CV,Suburb_Narre Warren,0.0
+Lasso CV,Suburb_New Gisborne,0.0
+Lasso CV,Suburb_Newport,-0.0
+Lasso CV,Suburb_Niddrie,0.005280505849749338
+Lasso CV,Suburb_Noble Park,-0.0003162838886200151
+Lasso CV,Suburb_North Melbourne,0.0033067511743772532
+Lasso CV,Suburb_North Warrandyte,0.0
+Lasso CV,Suburb_Northcote,0.020002423963381127
+Lasso CV,Suburb_Notting Hill,-0.0
+Lasso CV,Suburb_Nunawading,0.0006121858048671517
+Lasso CV,Suburb_Oak Park,-0.0006627773368695427
+Lasso CV,Suburb_Oakleigh,-0.003430933830126814
+Lasso CV,Suburb_Oakleigh East,-4.1813313273779796e-05
+Lasso CV,Suburb_Oakleigh South,-0.0005843062844345106
+Lasso CV,Suburb_Officer,0.0
+Lasso CV,Suburb_Ormond,0.0020135682167234776
+Lasso CV,Suburb_Pakenham,0.0
+Lasso CV,Suburb_Parkdale,0.014680485170764623
+Lasso CV,Suburb_Parkville,0.007450243634785162
+Lasso CV,Suburb_Pascoe Vale,-0.010774031839851057
+Lasso CV,Suburb_Patterson Lakes,0.00019350924826239563
+Lasso CV,Suburb_Plumpton,0.0013611464134713615
+Lasso CV,Suburb_Point Cook,-0.0
+Lasso CV,Suburb_Port Melbourne,0.005148046606809827
+Lasso CV,Suburb_Prahran,-0.008575330083538652
+Lasso CV,Suburb_Preston,-0.002982561061913828
+Lasso CV,Suburb_Princes Hill,0.0031520319072818504
+Lasso CV,Suburb_Research,0.0
+Lasso CV,Suburb_Reservoir,-0.021712963094550883
+Lasso CV,Suburb_Richmond,0.0
+Lasso CV,Suburb_Riddells Creek,0.0
+Lasso CV,Suburb_Ringwood,0.0023592351241277687
+Lasso CV,Suburb_Ringwood East,3.848618037774542e-05
+Lasso CV,Suburb_Ringwood North,-0.0
+Lasso CV,Suburb_Ripponlea,-0.0
+Lasso CV,Suburb_Rockbank,0.0
+Lasso CV,Suburb_Rosanna,-0.0034190525893254926
+Lasso CV,Suburb_Rowville,-0.0
+Lasso CV,Suburb_Roxburgh Park,-0.0036867392512851317
+Lasso CV,Suburb_Sandhurst,-0.0
+Lasso CV,Suburb_Sandringham,0.004560849938220163
+Lasso CV,Suburb_Scoresby,0.0
+Lasso CV,Suburb_Seabrook,-0.0021555417484013357
+Lasso CV,Suburb_Seaford,0.0036165689652791775
+Lasso CV,Suburb_Seaholme,0.0
+Lasso CV,Suburb_Seddon,0.001294133181439508
+Lasso CV,Suburb_Silvan,0.0008008587020396305
+Lasso CV,Suburb_Skye,-0.0
+Lasso CV,Suburb_South Kingsville,-0.0016052814715191244
+Lasso CV,Suburb_South Melbourne,0.0
+Lasso CV,Suburb_South Morang,-0.0016362834255372913
+Lasso CV,Suburb_South Yarra,-0.0
+Lasso CV,Suburb_Southbank,-0.009179107197276605
+Lasso CV,Suburb_Spotswood,-0.0
+Lasso CV,Suburb_Springvale,0.0
+Lasso CV,Suburb_Springvale South,0.0
+Lasso CV,Suburb_St Albans,0.0
+Lasso CV,Suburb_St Helena,-0.002353211056449369
+Lasso CV,Suburb_St Kilda,-0.007492621836385048
+Lasso CV,Suburb_Strathmore,0.004781587077837196
+Lasso CV,Suburb_Strathmore Heights,-0.0020271585606906335
+Lasso CV,Suburb_Sunbury,0.01120553014840095
+Lasso CV,Suburb_Sunshine,0.005454356573474389
+Lasso CV,Suburb_Sunshine North,-0.0024718606463719228
+Lasso CV,Suburb_Sunshine West,-0.008451193436066023
+Lasso CV,Suburb_Surrey Hills,0.0015160162162906434
+Lasso CV,Suburb_Sydenham,-0.0
+Lasso CV,Suburb_Tarneit,-0.0
+Lasso CV,Suburb_Taylors Hill,0.0
+Lasso CV,Suburb_Taylors Lakes,-0.0
+Lasso CV,Suburb_Tecoma,0.0
+Lasso CV,Suburb_Templestowe,0.005726333803699343
+Lasso CV,Suburb_Templestowe Lower,-0.00034659907280335027
+Lasso CV,Suburb_The Basin,-0.0
+Lasso CV,Suburb_Thomastown,0.0
+Lasso CV,Suburb_Thornbury,0.007731779747046816
+Lasso CV,Suburb_Toorak,0.009926810746394555
+Lasso CV,Suburb_Travancore,0.0
+Lasso CV,Suburb_Truganina,-0.0
+Lasso CV,Suburb_Tullamarine,0.0
+Lasso CV,Suburb_Upwey,0.0
+Lasso CV,Suburb_Vermont,0.0
+Lasso CV,Suburb_Vermont South,-0.0
+Lasso CV,Suburb_Viewbank,-0.006902209529570592
+Lasso CV,Suburb_Wallan,-0.0
+Lasso CV,Suburb_Wantirna,-0.003960192925070943
+Lasso CV,Suburb_Wantirna South,-0.0003661251901882225
+Lasso CV,Suburb_Warrandyte,0.00048342447140374046
+Lasso CV,Suburb_Warranwood,-0.0
+Lasso CV,Suburb_Waterways,0.0
+Lasso CV,Suburb_Watsonia,-0.0
+Lasso CV,Suburb_Watsonia North,-0.003257829875601117
+Lasso CV,Suburb_Wattle Glen,0.0
+Lasso CV,Suburb_Werribee,-0.008361364059087129
+Lasso CV,Suburb_Werribee South,-0.00041000924995861373
+Lasso CV,Suburb_West Footscray,-0.006786882611782208
+Lasso CV,Suburb_West Melbourne,0.0033635301250167925
+Lasso CV,Suburb_Westmeadows,0.0
+Lasso CV,Suburb_Wheelers Hill,0.0004671919555966593
+Lasso CV,Suburb_Whittlesea,0.0
+Lasso CV,Suburb_Williams Landing,0.0
+Lasso CV,Suburb_Williamstown,0.01568398594223095
+Lasso CV,Suburb_Williamstown North,-0.0
+Lasso CV,Suburb_Windsor,0.0
+Lasso CV,Suburb_Wollert,0.0
+Lasso CV,Suburb_Wonga Park,0.0006394318284704579
+Lasso CV,Suburb_Wyndham Vale,0.0030097871476342315
+Lasso CV,Suburb_Yallambie,-0.004193540174617663
+Lasso CV,Suburb_Yarra Glen,0.0
+Lasso CV,Suburb_Yarraville,0.003786358985696947
+Lasso CV,Suburb_croydon,-0.0
+Lasso CV,Suburb_viewbank,-0.0
+Lasso CV,Type_t,-0.0496069211666401
+Lasso CV,Type_u,-0.1899709396588092
+Lasso CV,Method_S,0.0328584105077736
+Lasso CV,Method_SA,0.0007355334784139236
+Lasso CV,Method_SP,0.00792580324927934
+Lasso CV,Method_VB,-0.0005462381640304464
+Lasso CV,CouncilArea_Bayside City Council,0.03968659494153505
+Lasso CV,CouncilArea_Boroondara City Council,0.045905947193229844
+Lasso CV,CouncilArea_Brimbank City Council,-0.06063951323092761
+Lasso CV,CouncilArea_Cardinia Shire Council,0.0001776591616996815
+Lasso CV,CouncilArea_Casey City Council,-0.0
+Lasso CV,CouncilArea_Darebin City Council,-0.0
+Lasso CV,CouncilArea_Frankston City Council,0.0037185323916469966
+Lasso CV,CouncilArea_Glen Eira City Council,0.0
+Lasso CV,CouncilArea_Greater Dandenong City Council,-0.000900098461098537
+Lasso CV,CouncilArea_Hobsons Bay City Council,-0.0
+Lasso CV,CouncilArea_Hume City Council,-0.05960177439379967
+Lasso CV,CouncilArea_Kingston City Council,0.0063590150102861755
+Lasso CV,CouncilArea_Knox City Council,-0.0009910259545381614
+Lasso CV,CouncilArea_Macedon Ranges Shire Council,0.009863356427703363
+Lasso CV,CouncilArea_Manningham City Council,0.008392624496873587
+Lasso CV,CouncilArea_Maribyrnong City Council,-0.014176473859577373
+Lasso CV,CouncilArea_Maroondah City Council,0.002784251589507729
+Lasso CV,CouncilArea_Melbourne City Council,0.01010073694835891
+Lasso CV,CouncilArea_Melton City Council,-0.03348102960859542
+Lasso CV,CouncilArea_Mitchell Shire Council,-0.0
+Lasso CV,CouncilArea_Monash City Council,-0.0
+Lasso CV,CouncilArea_Moonee Valley City Council,0.0032877921270591764
+Lasso CV,CouncilArea_Moorabool Shire Council,-0.0
+Lasso CV,CouncilArea_Moreland City Council,-0.0
+Lasso CV,CouncilArea_Nillumbik Shire Council,-0.0003425397472815968
+Lasso CV,CouncilArea_Port Phillip City Council,0.0
+Lasso CV,CouncilArea_Stonnington City Council,0.02394076907629118
+Lasso CV,CouncilArea_Whitehorse City Council,0.010183548118557902
+Lasso CV,CouncilArea_Whittlesea City Council,-0.031658152364227206
+Lasso CV,CouncilArea_Wyndham City Council,-0.04962477260615118
+Lasso CV,CouncilArea_Yarra City Council,0.026403765251379416
+Lasso CV,CouncilArea_Yarra Ranges Shire Council,-0.0
+Lasso CV,Regionname_Eastern Victoria,0.0
+Lasso CV,Regionname_Northern Metropolitan,-0.05897496406010564
+Lasso CV,Regionname_Northern Victoria,-0.0037244729411820172
+Lasso CV,Regionname_South-Eastern Metropolitan,0.0001187424269614133
+Lasso CV,Regionname_Southern Metropolitan,0.06595340043346944
+Lasso CV,Regionname_Western Metropolitan,-0.049870185124947085
+Lasso CV,Regionname_Western Victoria,-0.0063557517869987186

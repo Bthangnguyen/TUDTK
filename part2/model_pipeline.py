@@ -69,9 +69,9 @@ def evaluate_price_model(y_true_log: np.ndarray, y_pred_log: np.ndarray) -> Dict
     y_pred = safe_expm1(y_pred_log)
     return {
         "MAE": float(mean_absolute_error(y_true, y_pred)),
-        "RMSE": float(mean_squared_error(y_true, y_pred, squared=False)),
+        "RMSE": float(np.sqrt(mean_squared_error(y_true, y_pred))),
         "R2": float(r2_score(y_true, y_pred)),
-        "Log_RMSE": float(mean_squared_error(y_true_log, y_pred_log, squared=False)),
+        "Log_RMSE": float(np.sqrt(mean_squared_error(y_true_log, y_pred_log))),
     }
 
 
