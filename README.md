@@ -2,6 +2,16 @@
 
 This repository contains the coursework project for applying data fitting and linear regression methods to a real-world dataset.
 
+## At a glance
+
+| | |
+| --- | --- |
+| **Goal** | Predict Melbourne house prices and compare, honestly, whether regularisation helps over plain OLS. |
+| **Approach** | Leakage-safe preprocessing (all imputation and scaling fitted on the training split only), `log1p(Price)` target, OLS Full vs OLS Selected (correlation ranking + VIF pruning) vs Ridge CV vs Lasso CV. |
+| **Result** | **Lasso CV: R² 0.685**, Log RMSE 0.239, keeping 237 non-zero coefficients; Ridge CV R² 0.681; OLS Selected R² 0.632. OLS Full breaks down on the full one-hot feature set (huge errors from multicollinearity), which is exactly why regularisation is needed here. |
+| **Quality** | Reproducible pipeline (`python -m part2.model_pipeline` regenerates every table) and unit tests for the data and model pipelines. |
+| **Context** | Coursework for *Applied Mathematics & Statistics* (HCMUS). Author: Nguyen Quang Thang. |
+
 ## Part 2 goal
 
 The Part 2 modelling task predicts Melbourne housing prices using tabular regression models. The target variable is `Price`, and the model is trained on `log1p(Price)` because house prices are right-skewed.
